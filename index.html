@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Simple Site — Arunan</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#">Arunan</a>
+        <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <nav id="nav" class="site-nav">
+          <a href="#features">Features</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h1>Simple static website</h1>
+          <p>A lightweight, responsive starter site — built with plain HTML, CSS and a bit of JavaScript.</p>
+          <p><a class="btn" href="#features">See features</a></p>
+        </div>
+      </section>
+
+      <section id="features" class="container features">
+        <h2>Features</h2>
+        <div class="grid">
+          <article>
+            <h3>Responsive</h3>
+            <p>Looks good on phones, tablets and desktops.</p>
+          </article>
+          <article>
+            <h3>Accessible</h3>
+            <p>Keyboard-friendly nav and simple semantic structure.</p>
+          </article>
+          <article>
+            <h3>Interactive</h3>
+            <p>Small JavaScript for menu toggle and form feedback.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="container about">
+        <h2>About</h2>
+        <p>This is an example static site. It is intentionally minimal so you can copy it, modify it, or use it as a learning resource.</p>
+      </section>
+
+      <section id="contact" class="container contact">
+        <h2>Contact</h2>
+        <form id="contactForm" novalidate>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+
+          <button type="submit" class="btn">Send</button>
+          <p id="formStatus" class="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Arunan — Simple website example.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
